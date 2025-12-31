@@ -1,0 +1,15 @@
+{
+  "name": "My Little Diner TPV",
+  "short_name": "MLD TPV",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F85065",
+  "theme_color": "#F85065",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23F85065'/><text y='0.85em' x='0.1em' font-size='80'>🍔</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
